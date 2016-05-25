@@ -1,3 +1,0 @@
-Basic Use
-* Blueprints
-* C++
