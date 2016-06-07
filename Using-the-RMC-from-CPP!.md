@@ -8,11 +8,15 @@
 
 * **[Creating/Updating mesh sections using separate component arrays](https://github.com/Koderz/UE4RuntimeMeshComponent/wiki/Working-with-sections-using-component-arrays)**
 
-    Here we go over the basics of using the RMC like the UProceduralMeshComponent!
+    Here we go over the basics of creating/updating mesh sections using separate component arrays like the UProceduralMeshComponent!
 
 ***
 
-* **Creating/Updating mesh sections using packed vertex structures**
+* **[Creating/Updating mesh sections using packed vertex structures](https://github.com/Koderz/UE4RuntimeMeshComponent/wiki/Working-with-sections-using-packed-vertex-arrays)**
+
+    Here we go over the basics of create/updating mesh sections using packed vertex arrays
+
+***
 
 * **Controlling section settings**
 
