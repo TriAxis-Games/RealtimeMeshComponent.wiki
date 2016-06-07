@@ -8,7 +8,13 @@ First, to use convex collision, you will need to break up your mesh into one or 
 
 ***
 
-**To add a convex mesh, first we need our points**
+**First we need to enable simple collision by disabling ComplexAsSimple collision**
+
+```cpp
+RuntimeMesh->bUseComplexAsSimpleCollision = false;
+```
+
+**We'll then need our hull points:**
 
 ```cpp
 TArray<FVector> Vertices;
