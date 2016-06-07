@@ -23,6 +23,11 @@
 You do not have to supply all parts again, just what changed!
 ![](http://puu.sh/pjDJH/bdfd107ded.png)
 
+***
+
+**When you no longer want a mesh section. You can clear it!**
+
+![](http://puu.sh/pjEn1/ac2fc95ef2.png)
 
 ***
 
