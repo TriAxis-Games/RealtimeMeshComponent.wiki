@@ -4,7 +4,7 @@
 
 2. In your projects .Build.cs file you must add "RenderCore", "RHI", and "RuntimeMeshComponent"  to the PublicDependencyModuleNames.
 
-    ![C++ Plugin build file include](http://puu.sh/pjGdB/e9b9e67e21.png)
+    ![C++ Plugin build file include](http://puu.sh/pjHMV/8f9b6648fa.png)
 
 3. Then like any other C++ class, include the file  "RuntimeMeshComponent.h" to access the RMC!
 
