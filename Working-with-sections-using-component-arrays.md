@@ -42,6 +42,13 @@ This has the benefit of being simple, and is also a quick way to transition from
 	VertexColors.Add(FColor::White);
 	TextureCoordinates.Add(FVector2D(1, 0));
 
+	Triangles.Add(0);
+	Triangles.Add(1);
+	Triangles.Add(2);
+	Triangles.Add(0);
+	Triangles.Add(2);
+	Triangles.Add(3);
+
 ***
 
 **Then you can create the mesh section using one of the following two functions**
