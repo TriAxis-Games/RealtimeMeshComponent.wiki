@@ -24,9 +24,13 @@
 
 ***
 
-* **Batch Updating**
+* **[Convex Collision](https://github.com/Koderz/UE4RuntimeMeshComponent/wiki/Convex-Collision)**
 
-* **Convex Collision**
+    Here we go over the basics of setting up convex collision
+
+***
+
+* **Batch Updating**
 
 * **Customizing the vertex structure using the FRuntimeMeshVertex**
 
