@@ -4,7 +4,7 @@
 
 2. In your projects .Build.cs file you must add "ShaderCore", "RenderCore", "RHI", and "RuntimeMeshComponent"  to the PublicDependencyModuleNames.
 
-    ![C++ Plugin build file include](https://github.com/Koderz/UE4RuntimeMeshComponent/wiki/_new)
+    ![C++ Plugin build file include](http://puu.sh/pjKwq/f975793330.png)
 
 3. Then like any other C++ class, include the file  "RuntimeMeshComponent.h" to access the RMC!
 
