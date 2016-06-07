@@ -3,7 +3,8 @@
 * **[Making the RMC available to your project for C++](https://github.com/Koderz/UE4RuntimeMeshComponent/wiki/Making-the-RMC-available-to-your-project-in-CPP)**
 
 
-* **Creating/Updating mesh sections using separate component arrays**
+* **[Creating/Updating mesh sections using separate component arrays](https://github.com/Koderz/UE4RuntimeMeshComponent/wiki/Working-with-sections-using-component-arrays)**
+
 
 * **Creating/Updating mesh sections using packed vertex structures**
 
