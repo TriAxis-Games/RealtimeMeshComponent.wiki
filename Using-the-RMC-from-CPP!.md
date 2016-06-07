@@ -30,6 +30,8 @@
 
 ***
 
+### These sections are coming soon!
+
 * **Batch Updating**
 
 * **Customizing the vertex structure using the FRuntimeMeshVertex**
