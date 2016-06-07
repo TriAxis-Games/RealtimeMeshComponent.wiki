@@ -43,5 +43,5 @@ RuntimeMesh->ClearCollisionConvexMeshes();
 **To set all convex elements which will replace any current hulls**
 
 ```cpp
-RuntimeMesh->SetCollisionConvexMeshes(ConvexElements)
+RuntimeMesh->SetCollisionConvexMeshes(ConvexElements);
 ```
