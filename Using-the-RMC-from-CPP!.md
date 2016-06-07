@@ -1,6 +1,6 @@
 ##This topic is broken down into multiple sections:
 
-* **Making the RMC available to your project for C++**
+* **[https://github.com/Koderz/UE4RuntimeMeshComponent/wiki/Making-the-RMC-available-to-your-project-in-CPP](Making the RMC available to your project for C++)**
 
 * **Creating/Updating mesh sections using separate component arrays**
 
