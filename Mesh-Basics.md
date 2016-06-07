@@ -1,7 +1,4 @@
-## The basics of meshes
-
-
-**Meshes in the RMC are made up of 2 parts, the vertex buffer, and the index/triangle buffer.**
+### Meshes in the RMC are made up of 2 parts, the vertex buffer, and the index/triangle buffer.
 
 ***
 
