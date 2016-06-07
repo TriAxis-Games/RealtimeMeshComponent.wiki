@@ -18,7 +18,11 @@
 
 ***
 
-* **Controlling section settings**
+* **[Common section controls](https://github.com/Koderz/UE4RuntimeMeshComponent/wiki/Common-Section-Controls)**
+
+    Here we go over the common things like destroying a mesh, and changing properties like visibility, collision, and shadow casting.
+
+***
 
 * **Batch Updating**
 
