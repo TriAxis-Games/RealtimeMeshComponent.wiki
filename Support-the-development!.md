@@ -1,5 +1,3 @@
-# Support the Project
-
 The RMC started as a side project to support my own projects almost 3 years ago, after a few people asked for a copy I released it for free to the marketplace! I never expected that two years later it'd have over 15,000 downloads on the marketplace, countless more on GitHub and several large, well-known companies using it!
 
 In the hopefully near future I will release an extended version of the RMC which will contain a number of new features, tools, and extras. This will be a "premium" version that will go to the marketplace for sale. The current "Community" version will remain and continue to get engine, performance, and bug fixes. The extended version will just build off the community version and provide additional features.
