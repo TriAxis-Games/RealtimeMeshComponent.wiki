@@ -8,9 +8,9 @@
 ***
 
 * Basic information
-   1. [Installing the RMC from GitHub](/Installation/Installing-the-RMC-from-GitHub.md)
-   2. [Making the RMC available in C++](/Installation/Making-the-RMC-available-to-your-project-in-CPP.md)
-   3. [Mesh Basics](/RenderingConcepts/Mesh-Basics.md)
+   1. [Installing the RMC from GitHub](https://github.com/Koderz/RuntimeMeshComponent/wiki/Installation/Installing-the-RMC-from-GitHub.md)
+   2. [Making the RMC available in C++](https://github.com/Koderz/RuntimeMeshComponent/wiki/Installation/Making-the-RMC-available-to-your-project-in-CPP.md)
+   3. [Mesh Basics](https://github.com/Koderz/RuntimeMeshComponent/wiki/RenderingConcepts/Mesh-Basics.md)
 
 ***
 

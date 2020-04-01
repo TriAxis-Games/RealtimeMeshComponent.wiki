@@ -8,7 +8,7 @@
 
 2. The normal and tangent are unit vectors used to control lighting.
 
-![Normal, and Tangent Example](/Images/NormalTangentBitangent.png)
+![Normal, and Tangent Example](https://github.com/Koderz/RuntimeMeshComponent/wiki/Images/NormalTangentBitangent.png)
 
 1. The vertex color is a RGBA value that can be used for a number of things, from coloring, to texture blending.
 
@@ -20,4 +20,4 @@
 
 Currently the RMC only supports triangle-lists which mean that for each triangle you want to draw, you will append 3 indices to this array. For Example:
 
-![Indexed Rendering Example](/Images/IndexRendering.png)
+![Indexed Rendering Example](https://github.com/Koderz/RuntimeMeshComponent/wiki/Images/IndexRendering.png)
