@@ -1,21 +1,24 @@
 ## Welcome to the RuntimeMeshComponent help section:
 
-**The documentation has been broken down into several sections**
+*****The docs are currently being rewritten for version 4, please bear with me!*****
+
+**The documentation has been broken down into several sections. I recommend you start with the common pieces, which are shared between C++ and Blueprint and then move to either the C++ or Blueprint sections!**
+
 
 ***
 
-* **[Basic Concepts of the RMC](https://github.com/Koderz/UE4RuntimeMeshComponent/wiki/Basic-Concepts-of-the-RMC)**
+* Basic information
+   1. [Installing the RMC from GitHub](/Installation/Installing-the-RMC-from-GitHub.md)
+   2. [Making the RMC available in C++](/Installation/Making-the-RMC-available-to-your-project-in-CPP.md)
+   3. [Mesh Basics](/RenderingConcepts/Mesh-Basics.md)
 
 ***
 
-* **[Mesh Basics](https://github.com/Koderz/UE4RuntimeMeshComponent/wiki/Mesh-Basics)**
+* Blueprint Tutorials
+   1. asdf
 
 ***
 
-* **[Using the RMC from Blueprints!](https://github.com/Koderz/UE4RuntimeMeshComponent/wiki/Using-the-RMC-from-Blueprints!)**
-
-***
-
-* **[Using the RMC from C++!](https://github.com/Koderz/UE4RuntimeMeshComponent/wiki/Using-the-RMC-from-CPP!)**
+* C++ Tutorials
 
 ***

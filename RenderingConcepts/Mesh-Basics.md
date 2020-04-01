@@ -8,11 +8,11 @@
 
 2. The normal and tangent are unit vectors used to control lighting.
 
-![Normal, and Tangent Example](http://i.stack.imgur.com/tAQNN.png)
+![Normal, and Tangent Example](/Images/NormalTangentBitangent.png)
 
-3. The vertex color is a RGBA value that can be used for a number of things, from coloring, to texture blending.
+1. The vertex color is a RGBA value that can be used for a number of things, from coloring, to texture blending.
 
-4. The texture coordinates are used to align textures to the surface. The RMC supports up to 8 texture coordinate channels, and can switch between full precision (32 bit floating point)  and half precision (16 bit floating point) for each component.
+2. The texture coordinates are used to align textures to the surface. The RMC supports up to 8 texture coordinate channels, and can switch between full precision (32 bit floating point)  and half precision (16 bit floating point) for each component.
 
 ***
 
@@ -20,4 +20,4 @@
 
 Currently the RMC only supports triangle-lists which mean that for each triangle you want to draw, you will append 3 indices to this array. For Example:
 
-![Indexed Rendering Example](http://puu.sh/pjzoo/4c38497f66.png)
+![Indexed Rendering Example](/Images/IndexRendering.png)
